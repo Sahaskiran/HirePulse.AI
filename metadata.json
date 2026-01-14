@@ -1,0 +1,8 @@
+{
+  "name": "HirePulse.AI",
+  "description": "An advanced AI-powered dashboard for ATS scoring, resume-job matching, skill gap analysis, and interactive mock interviews with real-time feedback.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
